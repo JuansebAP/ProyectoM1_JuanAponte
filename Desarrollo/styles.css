@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f5ef; color: #493b32; font-family: Arial, sans-serif; }
+.container { width: min(92%, 980px); margin: auto; }
+.top { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; border-bottom: 1px solid #ddd2c4; }
+.brand { font-size: 24px; font-weight: bold; color: inherit; text-decoration: none; }
+.logo { color: #8b6b52; }
+.tag { font-size: 11px; letter-spacing: 2px; font-weight: bold; color: #796452; }
+.intro { text-align: center; padding: 36px 0 24px; }
+h1 { font-family: Georgia, serif; font-size: clamp(30px, 5vw, 52px); margin: 12px 0; font-weight: normal; }
+.intro p:last-child, .hint, footer { color: #746459; }
+.workspace { background: #fffdf9; border: 1px solid #e5dcd0; border-radius: 20px; padding: 24px; }
+.controls { display: flex; gap: 20px; margin-bottom: 20px; }
+.controls div { flex: 1; }
+label { display: block; font-size: 13px; font-weight: bold; margin-bottom: 7px; }
+select, button { font: inherit; color: inherit; border: 1px solid #d8cbbd; border-radius: 9px; background: white; padding: 10px; }
+select { width: 100%; }
+button { cursor: pointer; }
+button:hover { filter: brightness(.94); }
+button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid #875934; outline-offset: 3px; }
+.palette { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+.color-card { border: 1px solid #e5dcd0; border-radius: 13px; overflow: hidden; background: white; animation: appear .25s ease; }
+.swatch { min-height: 122px; padding: 10px; display: flex; justify-content: flex-end; align-items: flex-start; }
+.lock { background: #fffdf9; font-size: 13px; }
+.color-info { display: flex; align-items: center; justify-content: space-between; gap: 5px; padding: 9px; }
+.code { font-size: 12px; overflow-wrap: anywhere; }
+.copy { font-size: 12px; padding: 7px; }
+.primary { width: 100%; background: #705747; color: white; border: 0; margin-top: 20px; padding: 14px; font-weight: bold; }
+.hint, #status { text-align: center; font-size: 12px; }
+#status { min-height: 16px; margin-bottom: 0; }
+footer { text-align: center; font-size: 12px; padding: 24px 0; }
+@keyframes appear { from { opacity: .5; } to { opacity: 1; } }
+@media (max-width: 600px) { .palette { grid-template-columns: repeat(2,minmax(0,1fr)); } .workspace { padding: 12px; } .controls { gap: 10px; } .swatch { min-height: 100px; } .color-info { flex-wrap: wrap; } .brand { font-size: 19px; } .tag { letter-spacing: 1px; } }
+@media (prefers-reduced-motion: reduce) { .color-card { animation: none; } }
