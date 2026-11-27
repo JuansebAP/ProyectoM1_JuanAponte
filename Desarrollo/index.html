@@ -8,6 +8,7 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <!-- Encabezado con el nombre del proyecto. -->
   <header class="container top">
     <a class="brand" href="./"><span class="logo" aria-hidden="true">✿</span> change color.</a>
     <span class="tag">PROYECTO M1</span>
@@ -19,10 +20,12 @@
       <p>Encuentra la inspiración para tu próximo proyecto.</p>
     </section>
     <section class="workspace" aria-label="Generador de paletas">
+      <!-- Los selectores indican cuántos colores y qué formato mostrar. -->
       <div class="controls">
         <div><label for="size">Cantidad de colores</label><select id="size"><option>6</option><option>8</option><option>9</option></select></div>
         <div><label for="format">Formato</label><select id="format"><option>HEX</option><option>HSL</option><option>RGBA</option></select></div>
       </div>
+      <!-- JavaScript agrega las tarjetas dentro de este div. -->
       <div id="palette" class="palette"></div>
       <button id="generate" class="primary" type="button">↻ &nbsp; Generar nueva paleta</button>
       <p class="hint">Bloquea tus favoritos · Presiona espacio para generar</p>
