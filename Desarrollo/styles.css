@@ -1,6 +1,8 @@
+/* Estilos generales de la página. */
 * { box-sizing: border-box; }
 body { margin: 0; background: #f8f5ef; color: #493b32; font-family: Arial, sans-serif; }
 .container { width: min(92%, 980px); margin: auto; }
+/* Encabezado e introducción. */
 .top { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; border-bottom: 1px solid #ddd2c4; }
 .brand { font-size: 24px; font-weight: bold; color: inherit; text-decoration: none; }
 .logo { color: #8b6b52; }
@@ -8,6 +10,7 @@ body { margin: 0; background: #f8f5ef; color: #493b32; font-family: Arial, sans-
 .intro { text-align: center; padding: 36px 0 24px; }
 h1 { font-family: Georgia, serif; font-size: clamp(30px, 5vw, 52px); margin: 12px 0; font-weight: normal; }
 .intro p:last-child, .hint, footer { color: #746459; }
+/* Contenedor de los controles y la paleta. */
 .workspace { background: #fffdf9; border: 1px solid #e5dcd0; border-radius: 20px; padding: 24px; }
 .controls { display: flex; gap: 20px; margin-bottom: 20px; }
 .controls div { flex: 1; }
@@ -17,6 +20,7 @@ select { width: 100%; }
 button { cursor: pointer; }
 button:hover { filter: brightness(.94); }
 button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid #875934; outline-offset: 3px; }
+/* Grid distribuye las tarjetas en tres columnas. */
 .palette { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
 .color-card { border: 1px solid #e5dcd0; border-radius: 13px; overflow: hidden; background: white; animation: appear .25s ease; }
 .swatch { min-height: 122px; padding: 10px; display: flex; justify-content: flex-end; align-items: flex-start; }
@@ -28,6 +32,8 @@ button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid
 .hint, #status { text-align: center; font-size: 12px; }
 #status { min-height: 16px; margin-bottom: 0; }
 footer { text-align: center; font-size: 12px; padding: 24px 0; }
+/* Animación corta al mostrar los colores. */
 @keyframes appear { from { opacity: .5; } to { opacity: 1; } }
+/* En pantallas pequeñas uso dos columnas. */
 @media (max-width: 600px) { .palette { grid-template-columns: repeat(2,minmax(0,1fr)); } .workspace { padding: 12px; } .controls { gap: 10px; } .swatch { min-height: 100px; } .color-info { flex-wrap: wrap; } .brand { font-size: 19px; } .tag { letter-spacing: 1px; } }
 @media (prefers-reduced-motion: reduce) { .color-card { animation: none; } }
